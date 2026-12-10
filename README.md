@@ -1,6 +1,6 @@
-# Thermal energy storage with a solar air heater: numerical validation
+# Thermal energy storage with a solar air heater
 
-Work in progress.
+Validation work in progress.
 
 ## Aim
 Validate a numerical model against the experimental results of:
